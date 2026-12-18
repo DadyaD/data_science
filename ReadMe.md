@@ -20,5 +20,5 @@
 
 Стек: Python, pandas, LightGBM, scikit-learn, matplotlib, Git
 
-[Подробности и выводы →](./cmapss-rul-prediction/ReadMe.md) ·
-[Ноутбук →](./cmapss-rul-prediction/01_eda_cmapss.ipynb)
+[Подробности и выводы →](./Проект по определению остатка циклов работы двигателя/cmapss-rul-prediction/ReadMe.md) ·
+[Ноутбук →](./Проект по определению остатка циклов работы двигателя/cmapss-rul-prediction/01_eda_cmapss.ipynb)
